@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Image Editor",
+  "description": "An AI-powered image editor that transforms your photos based on text prompts. Upload an image, describe the changes you want, and let the AI generate a new version.",
+  "requestFramePermissions": []
+}
